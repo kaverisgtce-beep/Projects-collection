@@ -1,0 +1,18 @@
+text = input(f"Input a string without spaces")
+
+reversed_text = text[:-1]
+print(reversed_text)  # Output: !dlroW ,olleH
+
+
+
+print("The string is ",text)
+
+print("Reversed string is ",reversed_text)
+
+def reverse_string(text):
+    result = ""
+    for ch in text:
+        result = ch + result
+    return result
+
+print(reverse_string("data"))   # atad
