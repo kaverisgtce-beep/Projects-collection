@@ -1,0 +1,18 @@
+n = 5
+num = input(f"Enter {n} numbers: ").split()
+
+print("The numbers are :" ,num)
+num_int = list(map(int,num))
+
+print("The numbers are :" ,num_int)
+
+even_sum = 0
+
+print("Even numbers are :")
+
+for i in num_int:
+    if i%2==0:
+        print(i)
+        even_sum = even_sum + i
+
+print("Total of even numbers",even_sum)
